@@ -50,6 +50,40 @@ Gosto de resolver problemas reais, da compreensão dos requisitos à evolução 
 <p><a href="https://projeto-sorria.vercel.app/"><b>Abrir site</b></a> | <a href="https://github.com/joaoreis07/PROJETO-SORRIA">Ver código</a></p>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<h3>Dr. Luís Andrade</h3>
+<p>Site de estética facial com páginas de procedimentos, resultados, mentoria e formulário de consulta.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code></p>
+<p><a href="https://github.com/joaoreis07/DR.LUIS-ANDRADE-2">Ver código</a></p>
+</td>
+<td width="33%" valign="top">
+<h3>Vitta</h3>
+<p>Landing page para nutricionista, com agendamento e painel administrativo.</p>
+<p><code>React</code> <code>Vite</code> <code>Supabase</code></p>
+<p><a href="https://github.com/joaoreis07/vitta1">Ver código</a></p>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
+
+## `~/em-desenvolvimento`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Nivora Pay</h3>
+<p><img src="https://img.shields.io/badge/status-em_desenvolvimento-818CF8?style=flat-square&labelColor=0B1020" alt="Em desenvolvimento" /></p>
+<p>SaaS de gestão de negócios que busca centralizar clientes, mensalidades, cobranças e recebimentos, com mais organização e controle financeiro.</p>
+<p><a href="https://github.com/joaoreis07/NIVORA-PAY">Repositório</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>BusinessOS Odonto</h3>
+<p><img src="https://img.shields.io/badge/status-em_desenvolvimento-818CF8?style=flat-square&labelColor=0B1020" alt="Em desenvolvimento" /></p>
+<p>Plataforma de gestão de clínicas odontológicas para organizar pacientes, consultas, procedimentos e informações administrativas em um só lugar.</p>
+<p><a href="https://github.com/joaoreis07/bunisesSOS-ODONTO">Repositório</a></p>
+</td>
+</tr>
 </table>
 
 ## `~/stack`
